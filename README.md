@@ -5,7 +5,7 @@ Flowtoys Connect Bridge connected to your computer by USB. It offers the same pa
 [OSC module](https://github.com/jonglissimo/Flowtoy-Connect-Bridge-OSC-Module), but uses the bridge's serial
 text protocol instead of OSC, so no WiFi network is needed.
 
-Requires bridge firmware 2.x (component protocol). Use version 0.0.x of this module for older firmware.
+Requires bridge firmware 2.x (component protocol) from this repositories subfolder FlowtoysConnectBridgePIO.
 
 ## How to get the Bridge ready
 
